@@ -1,0 +1,11 @@
+[catalog.gnome-text-editor]
+name = "GNOME Text Editor"
+category = "editor"
+
+[templates.gnome_text_editor]
+input_path = "gnome-text-editor.xml"
+output_path = "$XDG_DATA_HOME/gtksourceview-5/styles/pollen-theme.xml"
+
+[templates.gnome_text_editor_dark]
+input_path = "gnome-text-editor-dark.xml"
+output_path = "$XDG_DATA_HOME/gtksourceview-5/styles/pollen-theme-dark.xml"

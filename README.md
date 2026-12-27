@@ -10,6 +10,19 @@ Pollen replaces generated files when your palette changes. Keep your own setting
 
 Removing a template stops updates and leaves the files in place. Switch to another theme or remove the include before deleting them.
 
+## What belongs in the catalog?
+
+We curate the catalog for apps that complement Pollen. A good fit has a supported way to load a separate theme file, a short setup procedure and a clear way to switch back. A one-time import or manual refresh is fine.
+
+We don’t accept templates that:
+
+- Replace desktop features such as the launcher or compositor, or duplicate built-in desktop theming.
+- Overwrite personal settings, shared stylesheets, installed extensions or files managed by a package manager.
+- Install software, change browser policies, recolor installed icons or require elevated privileges.
+- Discover profiles by running commands, fetch remote code or styles, or use a reload action to do anything beyond refreshing the theme.
+
+If an app needs a plugin or an unusual setup, open an issue first. Explain how users would load the theme and switch back.
+
 ## Contribute a template
 
 **Write a theme, not an installer.** A template must work without permission to reload the app.
@@ -67,7 +80,11 @@ reload = { process = "example", command = ["example", "reload"] }
 
 Signals require an exact process name and must be `SIGUSR1`, `SIGUSR2` or `SIGHUP`. Check that **every** matching process handles the signal, including helpers. An unhandled signal can terminate the app.
 
-Commands run as the user with literal arguments, without an implicit shell. Use `process` to skip the command when the app is closed. Omit it only if the command cannot start the app. Do not invoke interpreters, edit files, restart processes or perform unrelated work. Reviewers check what the command does, not just its syntax.
+Pollen asks for approval before running a reload command. Once approved, the command runs with the user’s permissions. Pollen cannot limit it to refreshing colors, so reviewers check what the command does.
+
+Set `process` to the app’s process name so Pollen runs the reload command only while the app is running. Omit `process` only when the command cannot launch the app.
+
+Pass arguments literally. Pollen does not start a shell. Do not invoke interpreters, edit files, restart processes or perform unrelated work.
 
 Pollen requests a reload only after a successful render changes an output. A failed reload leaves the generated theme in place.
 

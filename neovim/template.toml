@@ -1,0 +1,7 @@
+[catalog.neovim]
+name = "Neovim"
+category = "editor"
+
+[templates.nvim-base16]
+input_path = "neovim.lua"
+output_path = "$XDG_CONFIG_HOME/nvim/lua/pollen-theme.lua"

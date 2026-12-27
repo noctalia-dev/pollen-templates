@@ -1,0 +1,18 @@
+[catalog.sublime-text]
+name = "Sublime Text"
+category = "editor"
+
+[templates.sublime_text_4_color_scheme]
+input_path = "sublime-text.sublime-color-scheme"
+output_path = "$XDG_CONFIG_HOME/sublime-text/Packages/User/pollen-theme.sublime-color-scheme"
+requires_path = "$XDG_CONFIG_HOME/sublime-text"
+
+[templates.sublime_text_4_theme]
+input_path = "sublime-text-st4.sublime-theme"
+output_path = "$XDG_CONFIG_HOME/sublime-text/Packages/Theme - Default/pollen-theme.sublime-theme"
+requires_path = "$XDG_CONFIG_HOME/sublime-text"
+
+[templates.sublime_text_3_color_scheme]
+input_path = "sublime-text.sublime-color-scheme"
+output_path = "$XDG_CONFIG_HOME/sublime-text-3/Packages/User/pollen-theme.sublime-color-scheme"
+requires_path = "$XDG_CONFIG_HOME/sublime-text-3"

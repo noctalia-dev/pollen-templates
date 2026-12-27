@@ -1,0 +1,7 @@
+[catalog.konsole]
+name = "Konsole"
+category = "terminal"
+
+[templates.konsole]
+input_path = "konsole.colorscheme"
+output_path = "$XDG_DATA_HOME/konsole/pollen-theme.colorscheme"

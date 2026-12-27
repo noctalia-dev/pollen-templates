@@ -1,0 +1,18 @@
+[catalog.prismlauncher]
+name = "Prism Launcher"
+category = "gaming"
+
+[templates.prismlauncher]
+input_path = "prismlauncher.json"
+output_path = "$XDG_DATA_HOME/PrismLauncher/themes/pollen-theme/theme.json"
+requires_path = "$XDG_DATA_HOME/PrismLauncher"
+
+[templates.prismlauncher_flatpak]
+input_path = "prismlauncher.json"
+output_path = "~/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/themes/pollen-theme/theme.json"
+requires_path = "~/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher"
+
+[templates.freesmlauncher]
+input_path = "prismlauncher.json"
+output_path = "$XDG_DATA_HOME/FreesmLauncher/themes/pollen-theme/theme.json"
+requires_path = "$XDG_DATA_HOME/FreesmLauncher"

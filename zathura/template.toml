@@ -1,0 +1,13 @@
+[catalog.zathura]
+name = "Zathura"
+category = "misc"
+
+[templates.zathura]
+input_path = "zathurarc"
+output_path = "$XDG_CONFIG_HOME/zathura/pollen-theme.rc"
+requires_path = "$XDG_CONFIG_HOME/zathura"
+
+[templates.zathura-flatpak]
+input_path = "zathurarc"
+output_path = "~/.var/app/org.pwmt.zathura/config/zathura/pollen-theme.rc"
+requires_path = "~/.var/app/org.pwmt.zathura"

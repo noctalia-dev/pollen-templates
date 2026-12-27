@@ -1,0 +1,7 @@
+[catalog.fzf]
+name = "fzf"
+category = "terminal"
+
+[templates.fzf]
+input_path = "fzf.opts"
+output_path = "$XDG_CONFIG_HOME/fzf/pollen-theme.opts"

@@ -1,0 +1,11 @@
+[catalog.yazi]
+name = "Yazi"
+category = "terminal"
+
+[templates.yazi]
+input_path = "yazi.toml"
+output_path = "$XDG_CONFIG_HOME/yazi/flavors/pollen-theme.yazi/flavor.toml"
+
+[templates.yazi-syntax]
+input_path = "yazi.tmTheme"
+output_path = "$XDG_CONFIG_HOME/yazi/flavors/pollen-theme.yazi/tmtheme.xml"
