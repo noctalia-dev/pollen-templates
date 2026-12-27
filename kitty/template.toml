@@ -1,0 +1,8 @@
+[catalog.kitty]
+name = "Kitty"
+category = "terminal"
+
+[templates.kitty]
+input_path = "kitty.conf"
+output_path = "$XDG_CONFIG_HOME/kitty/themes/pollen-theme.conf"
+reload = { process = "kitty", signal = "SIGUSR1" }

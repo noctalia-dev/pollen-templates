@@ -1,0 +1,8 @@
+[catalog.helix]
+name = "Helix"
+category = "editor"
+
+[templates.helix]
+input_path = "helix.toml"
+output_path = "$XDG_CONFIG_HOME/helix/themes/pollen-theme.toml"
+reload = { process = "hx", signal = "SIGUSR1" }

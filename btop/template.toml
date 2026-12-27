@@ -1,0 +1,8 @@
+[catalog.btop]
+name = "btop"
+category = "misc"
+
+[templates.btop]
+input_path = "btop.theme"
+output_path = "$XDG_CONFIG_HOME/btop/themes/pollen-theme.theme"
+reload = { process = "btop", signal = "SIGUSR2" }

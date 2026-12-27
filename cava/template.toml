@@ -1,0 +1,7 @@
+[catalog.cava]
+name = "CAVA"
+category = "audio"
+
+[templates.cava]
+input_path = "cava.ini"
+output_path = "$XDG_CONFIG_HOME/cava/themes/pollen-theme"

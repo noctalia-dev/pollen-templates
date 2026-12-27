@@ -1,0 +1,7 @@
+[catalog.ghostty]
+name = "Ghostty"
+category = "terminal"
+
+[templates.ghostty]
+input_path = "ghostty"
+output_path = "$XDG_CONFIG_HOME/ghostty/themes/pollen-theme"

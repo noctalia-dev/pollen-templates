@@ -1,0 +1,7 @@
+[catalog.emacs]
+name = "Emacs"
+category = "editor"
+
+[templates.emacs]
+input_path = "emacs.el"
+output_path = "$XDG_DATA_HOME/pollen/emacs/pollen-theme.el"

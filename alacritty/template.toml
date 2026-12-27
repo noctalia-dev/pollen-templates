@@ -1,0 +1,7 @@
+[catalog.alacritty]
+name = "Alacritty"
+category = "terminal"
+
+[templates.alacritty]
+input_path = "alacritty.toml"
+output_path = "$XDG_CONFIG_HOME/alacritty/themes/pollen-theme.toml"

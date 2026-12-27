@@ -1,0 +1,7 @@
+[catalog.wezterm]
+name = "WezTerm"
+category = "terminal"
+
+[templates.wezterm]
+input_path = "wezterm.toml"
+output_path = "$XDG_CONFIG_HOME/wezterm/colors/pollen-theme.toml"
