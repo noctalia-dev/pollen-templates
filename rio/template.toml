@@ -1,0 +1,7 @@
+[catalog.rio]
+name = "Rio"
+category = "terminal"
+
+[templates.rio]
+input_path = "rio.toml"
+output_path = "$XDG_CONFIG_HOME/rio/themes/pollen-theme.toml"
