@@ -1,0 +1,8 @@
+[catalog.lazyvim]
+name = "LazyVim"
+category = "editor"
+
+[templates.lazyvim]
+input_path = "lazyvim.lua"
+output_path = "$XDG_CONFIG_HOME/nvim/colors/pollen-theme.lua"
+requires_path = "$XDG_CONFIG_HOME/nvim/lazyvim.json"

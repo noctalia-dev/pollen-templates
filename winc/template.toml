@@ -1,0 +1,11 @@
+[catalog.winc]
+name = "Winc"
+category = "editor"
+
+[templates.winc-dark]
+input_path = "winc-dark.json"
+output_path = "$XDG_CONFIG_HOME/winc/themes/pollen-theme-dark.json"
+
+[templates.winc-light]
+input_path = "winc-light.json"
+output_path = "$XDG_CONFIG_HOME/winc/themes/pollen-theme-light.json"
